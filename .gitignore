@@ -13,3 +13,14 @@ tableau-temp/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Generated outputs — rebuild with build_analysis_extract.py and the notebooks
+airbnb_clean.db
+neighborhood_summary.csv
+best_value_neighborhoods.csv
+high_price_neighborhoods.csv
+large_properties_neighborhoods.csv
+most_listings_neighborhoods.csv
+neighborhood_shortterm_*.csv
+geo_*.csv
+geo_*.geojson

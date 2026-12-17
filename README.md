@@ -93,30 +93,36 @@ Bootstrapping each neighborhood 2,000 times puts the 95% confidence interval on 
 
 ## Repository layout
 
+Source and inputs are committed; generated outputs are not, since the notebooks and
+`build_analysis_extract.py` rebuild them in a couple of minutes.
+
 | Path | What it is |
 |---|---|
 | `Airbnb Project.ipynb` | Main pipeline — loads the scrape, cleans it, builds the SQLite summary tables |
 | `Airbnb Geospatial Analysis.ipynb` | DBSCAN clustering and Getis-Ord hot-spot analysis on 3,687 short-term listings |
 | `build_analysis_extract.py` | Builds the Tableau-facing extract: flags rather than filters, adds price per person, stay type, host buckets |
-| `listings_2026-06-14.csv` | Raw Inside Airbnb scrape, 7,332 listings × 90 columns |
-| `listings.csv` | Prior vintage (June 2025), 7,804 × 79 — kept for year-over-year comparison |
-| `listings_analysis_2026-06-14.csv` | Cleaned analysis extract, 7,332 × 38 — what Tableau connects to |
-| `airbnb_clean.db` | SQLite database with the summary and geospatial tables |
+| `listings_2026-06-14.csv` | Raw Inside Airbnb scrape, 7,332 listings x 90 columns |
+| `listings_analysis_2026-06-14.csv` | Cleaned analysis extract, 7,332 x 38 — what the workbook connects to |
 | `neighbourhoods.geojson` | SF neighborhood boundaries, 37 polygons |
-| `sf_airbnb_analysis.twb` | Current Tableau workbook |
-| `SF AirBnb Avg Price by Neighborhood.twb` | Earlier workbook |
+| `sf_airbnb_analysis.twb` | Tableau workbook — the value map and the price-vs-value quadrant |
 | `tableau_palettes.tps` | Colorblind-safe palettes used by the dashboards |
-| `Geospatial Analysis/` | Cluster outputs, hulls, per-neighborhood heterogeneity |
-| `csv_backup_2025-06-17/` | 2025 summary tables, for the year-over-year comparison |
+| `images/` | Dashboard screenshots |
+
+Not committed, rebuilt on demand: `airbnb_clean.db`, the five neighborhood summary
+CSVs, and the `Geospatial Analysis/` cluster outputs.
 
 ### Reproducing
 
 ```bash
-python build_analysis_extract.py       # rebuilds listings_analysis_<vintage>.csv
-jupyter notebook "Airbnb Project.ipynb"
+python build_analysis_extract.py            # rebuilds listings_analysis_<vintage>.csv
+jupyter notebook "Airbnb Project.ipynb"     # builds airbnb_clean.db and the summary CSVs
+jupyter notebook "Airbnb Geospatial Analysis.ipynb"   # reads that database
 ```
 
-Both notebooks are parameterized on a single `VINTAGE` constant, so pointing them at a new Inside Airbnb scrape is a one-line change and the Tableau workbooks pick up the new numbers without rewiring.
+Run the notebooks in that order — the geospatial one reads the database the first
+one writes. Both are parameterized on a single `VINTAGE` constant, so pointing them
+at a new Inside Airbnb scrape is a one-line change and the workbook picks up the new
+numbers without rewiring.
 
 ---
 
@@ -130,7 +136,9 @@ Color ranges are set to the p5–p95 of the actual data rather than the theoreti
 
 ## Data source
 
-[Inside Airbnb — San Francisco](https://insideairbnb.com/get-the-data/), scrapes dated 2026-06-14 and 2025-06-17. Inside Airbnb publishes under a Creative Commons CC0 1.0 Universal licence.
+[Inside Airbnb — San Francisco](https://insideairbnb.com/get-the-data/), scrape dated 2026-06-14, published under a Creative Commons CC0 1.0 Universal licence.
+
+The year-over-year figures above come from the 2025-06-17 scrape, which is not committed here to keep the repository small. It is available from Inside Airbnb's archive, and earlier commits in this repository still contain it.
 
 `estimated_occupancy_l365d` and `estimated_revenue_l365d` are Inside Airbnb's modelled estimates derived from review pacing, not observed bookings, and are treated as such throughout.
 
