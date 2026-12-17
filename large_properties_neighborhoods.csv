@@ -1,37 +1,29 @@
 neighborhood,avg_bedrooms,avg_beds
-Diamond Heights,2.4,2.9
-Haight Ashbury,1.78,2.16
-Twin Peaks,1.74,2.29
-Parkside,1.7,2.26
-Bernal Heights,1.67,2.11
-Noe Valley,1.65,1.9
-Ocean View,1.65,1.91
-Inner Sunset,1.63,2.05
-Seacliff,1.63,2.0
-Inner Richmond,1.62,2.08
-Mission,1.6,1.83
-Outer Richmond,1.6,2.06
-Presidio Heights,1.59,2.07
-Outer Mission,1.58,1.89
-Castro/Upper Market,1.57,1.9
-Russian Hill,1.56,2.07
-Western Addition,1.55,1.86
-Glen Park,1.53,2.0
-Outer Sunset,1.53,1.95
-Bayview,1.53,1.97
-Excelsior,1.48,1.71
-Potrero Hill,1.46,1.74
-Pacific Heights,1.45,1.81
-Presidio,1.44,2.11
-Marina,1.44,1.86
-West of Twin Peaks,1.42,1.88
-Lakeshore,1.39,1.64
-Visitacion Valley,1.36,1.93
-North Beach,1.34,1.78
-Crocker Amazon,1.34,1.56
-South of Market,1.3,1.54
-Nob Hill,1.11,1.48
-Financial District,1.03,1.76
-Golden Gate Park,1.0,1.0
-Chinatown,0.85,1.44
-Downtown/Civic Center,0.77,1.6
+Pacific Heights,2.3,2.41
+Inner Sunset,2.2,2.61
+Haight Ashbury,2.18,2.06
+Inner Richmond,2.12,2.22
+Visitacion Valley,2.0,2.42
+Castro/Upper Market,1.97,2.07
+Western Addition,1.95,1.81
+Parkside,1.95,2.44
+Bayview,1.94,2.07
+Ocean View,1.93,2.02
+Outer Sunset,1.88,2.08
+Outer Mission,1.88,2.13
+Bernal Heights,1.87,2.14
+Mission,1.86,1.9
+Excelsior,1.83,2.01
+Lakeshore,1.79,1.98
+Noe Valley,1.78,1.98
+Russian Hill,1.76,2.27
+North Beach,1.71,2.55
+West of Twin Peaks,1.66,1.88
+Outer Richmond,1.63,1.96
+Marina,1.52,1.9
+Potrero Hill,1.49,1.56
+Nob Hill,1.43,1.65
+South of Market,1.39,1.58
+Downtown/Civic Center,1.33,1.84
+Financial District,1.15,1.8
+Chinatown,1.06,1.41

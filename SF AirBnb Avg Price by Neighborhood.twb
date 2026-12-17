@@ -30,7 +30,7 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='neighborhood_summary' name='textscan.17fj69y0s8bn011e2i06d1abnujv'>
-            <connection class='textscan' cleaning='yes' compat='no' csvFile='/Users/brettloy/Desktop/SQL Project/neighborhood_summary.csv' dataRefreshTime='' directory='/Users/brettloy/Desktop/SQL Project' interpretationMode='8' validate='no' workgroup-auth-mode='as-is' />
+            <connection class='textscan' cleaning='yes' compat='no' csvFile='/Users/brettloy/Desktop/AirBnb Project/neighborhood_summary.csv' dataRefreshTime='' directory='/Users/brettloy/Desktop/AirBnb Project' interpretationMode='8' validate='no' workgroup-auth-mode='as-is' />
           </named-connection>
         </named-connections>
         <relation type='collection'>
@@ -254,160 +254,6 @@
           <field>[neighborhood]</field>
         </drill-path>
       </drill-paths>
-      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
-        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/Users/brettloy/Desktop/SF AirBnb Avg Price by Neighborhood.twb Files/Data/tableau-temp/#TableauTemp_1t4c4nk1qum1lw1721alo0wv0uv1.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='07/15/2025 06:35:34 PM' username=''>
-          <relation type='collection'>
-            <relation name='neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5' table='[Extract].[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5]' type='table' />
-            <relation name='best_value_neighborhoods.csv_B303CC38BD494D77949A1ACD2CC9D0B6' table='[Extract].[best_value_neighborhoods.csv_B303CC38BD494D77949A1ACD2CC9D0B6]' type='table' />
-          </relation>
-          <cols>
-            <map key='[avg_bathrooms]' value='[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5].[avg_bathrooms]' />
-            <map key='[avg_bedrooms]' value='[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5].[avg_bedrooms]' />
-            <map key='[avg_beds]' value='[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5].[avg_beds]' />
-            <map key='[avg_price (best_value_neighborhoods.csv)]' value='[best_value_neighborhoods.csv_B303CC38BD494D77949A1ACD2CC9D0B6].[avg_price]' />
-            <map key='[avg_price]' value='[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5].[avg_price]' />
-            <map key='[avg_rating (best_value_neighborhoods.csv)]' value='[best_value_neighborhoods.csv_B303CC38BD494D77949A1ACD2CC9D0B6].[avg_rating]' />
-            <map key='[avg_rating]' value='[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5].[avg_rating]' />
-            <map key='[neighborhood (best_value_neighborhoods.csv)]' value='[best_value_neighborhoods.csv_B303CC38BD494D77949A1ACD2CC9D0B6].[neighborhood]' />
-            <map key='[neighborhood]' value='[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5].[neighborhood]' />
-            <map key='[total_listings]' value='[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5].[total_listings]' />
-          </cols>
-          <metadata-records>
-            <metadata-record class='column'>
-              <remote-name>neighborhood</remote-name>
-              <remote-type>129</remote-type>
-              <local-name>[neighborhood]</local-name>
-              <parent-name>[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5]</parent-name>
-              <remote-alias>neighborhood</remote-alias>
-              <ordinal>0</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>string</local-type>
-              <aggregation>Count</aggregation>
-              <approx-count>36</approx-count>
-              <contains-null>true</contains-null>
-              <collation flag='0' name='LEN_RUS' />
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>avg_price</remote-name>
-              <remote-type>5</remote-type>
-              <local-name>[avg_price]</local-name>
-              <parent-name>[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5]</parent-name>
-              <remote-alias>avg_price</remote-alias>
-              <ordinal>1</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>real</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>36</approx-count>
-              <contains-null>true</contains-null>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>avg_rating</remote-name>
-              <remote-type>5</remote-type>
-              <local-name>[avg_rating]</local-name>
-              <parent-name>[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5]</parent-name>
-              <remote-alias>avg_rating</remote-alias>
-              <ordinal>2</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>real</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>19</approx-count>
-              <contains-null>true</contains-null>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>avg_bathrooms</remote-name>
-              <remote-type>5</remote-type>
-              <local-name>[avg_bathrooms]</local-name>
-              <parent-name>[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5]</parent-name>
-              <remote-alias>avg_bathrooms</remote-alias>
-              <ordinal>3</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>real</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>28</approx-count>
-              <contains-null>true</contains-null>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>avg_bedrooms</remote-name>
-              <remote-type>5</remote-type>
-              <local-name>[avg_bedrooms]</local-name>
-              <parent-name>[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5]</parent-name>
-              <remote-alias>avg_bedrooms</remote-alias>
-              <ordinal>4</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>real</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>29</approx-count>
-              <contains-null>true</contains-null>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>avg_beds</remote-name>
-              <remote-type>5</remote-type>
-              <local-name>[avg_beds]</local-name>
-              <parent-name>[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5]</parent-name>
-              <remote-alias>avg_beds</remote-alias>
-              <ordinal>5</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>real</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>31</approx-count>
-              <contains-null>true</contains-null>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>total_listings</remote-name>
-              <remote-type>20</remote-type>
-              <local-name>[total_listings]</local-name>
-              <parent-name>[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5]</parent-name>
-              <remote-alias>total_listings</remote-alias>
-              <ordinal>6</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>integer</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>33</approx-count>
-              <contains-null>true</contains-null>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>neighborhood</remote-name>
-              <remote-type>129</remote-type>
-              <local-name>[neighborhood (best_value_neighborhoods.csv)]</local-name>
-              <parent-name>[best_value_neighborhoods.csv_B303CC38BD494D77949A1ACD2CC9D0B6]</parent-name>
-              <remote-alias>neighborhood</remote-alias>
-              <ordinal>7</ordinal>
-              <family>best_value_neighborhoods.csv</family>
-              <local-type>string</local-type>
-              <aggregation>Count</aggregation>
-              <approx-count>13</approx-count>
-              <contains-null>true</contains-null>
-              <collation flag='0' name='LEN_RUS' />
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>avg_price</remote-name>
-              <remote-type>5</remote-type>
-              <local-name>[avg_price (best_value_neighborhoods.csv)]</local-name>
-              <parent-name>[best_value_neighborhoods.csv_B303CC38BD494D77949A1ACD2CC9D0B6]</parent-name>
-              <remote-alias>avg_price</remote-alias>
-              <ordinal>8</ordinal>
-              <family>best_value_neighborhoods.csv</family>
-              <local-type>real</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>13</approx-count>
-              <contains-null>true</contains-null>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>avg_rating</remote-name>
-              <remote-type>5</remote-type>
-              <local-name>[avg_rating (best_value_neighborhoods.csv)]</local-name>
-              <parent-name>[best_value_neighborhoods.csv_B303CC38BD494D77949A1ACD2CC9D0B6]</parent-name>
-              <remote-alias>avg_rating</remote-alias>
-              <ordinal>9</ordinal>
-              <family>best_value_neighborhoods.csv</family>
-              <local-type>real</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>10</approx-count>
-              <contains-null>true</contains-null>
-            </metadata-record>
-          </metadata-records>
-        </connection>
-      </extract>
       <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
       <style>
         <style-rule element='mark'>
@@ -460,9 +306,6 @@
                 </columns>
               </relation>
             </properties>
-            <properties context='extract'>
-              <relation name='best_value_neighborhoods.csv_B303CC38BD494D77949A1ACD2CC9D0B6' table='[Extract].[best_value_neighborhoods.csv_B303CC38BD494D77949A1ACD2CC9D0B6]' type='table' />
-            </properties>
           </object>
           <object caption='neighborhood_summary.csv' id='neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5'>
             <properties context=''>
@@ -477,9 +320,6 @@
                   <column datatype='integer' name='total_listings' ordinal='6' />
                 </columns>
               </relation>
-            </properties>
-            <properties context='extract'>
-              <relation name='neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5' table='[Extract].[neighborhood_summary.csv_3E4E154715954407AD0D3CFF6F76ACA5]' type='table' />
             </properties>
           </object>
         </objects>
@@ -499,10 +339,10 @@
       <connection class='federated'>
         <named-connections>
           <named-connection caption='neighbourhoods' name='ogrdirect.1f36xz40ak4m3e18bm3ha0qla9f1'>
-            <connection class='ogrdirect' directory='/Users/brettloy/Desktop/SQL Project' tablename='' workgroup-auth-mode='as-is' />
+            <connection class='ogrdirect' directory='/Users/brettloy/Desktop/AirBnb Project' tablename='' workgroup-auth-mode='as-is' />
           </named-connection>
           <named-connection caption='neighborhood_summary' name='textscan.0tx346q1ue5vn71481xdc11fpn5t'>
-            <connection class='textscan' directory='/Users/brettloy/Desktop/SQL Project' workgroup-auth-mode='as-is' />
+            <connection class='textscan' directory='/Users/brettloy/Desktop/AirBnb Project' workgroup-auth-mode='as-is' />
           </named-connection>
         </named-connections>
         <relation join='inner' type='join'>
@@ -686,156 +526,6 @@
       <column caption='Neighbourhood' datatype='string' name='[neighbourhood]' role='dimension' type='nominal' />
       <column caption='Neighbourhood Group' datatype='string' name='[neighbourhood_group]' role='dimension' type='nominal' />
       <column caption='Total Listings' datatype='integer' name='[total_listings]' role='measure' type='quantitative' />
-      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
-        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/Users/brettloy/Desktop/SF AirBnb Avg Price by Neighborhood.twb Files/Data/tableau-temp/#TableauTemp_1m7404o0likd6f1blxdli0sjks7a.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='07/15/2025 06:41:43 PM' username=''>
-          <relation name='Extract' table='[Extract].[Extract]' type='table' />
-          <metadata-records>
-            <metadata-record class='column'>
-              <remote-name>neighbourhood</remote-name>
-              <remote-type>129</remote-type>
-              <local-name>[neighbourhood]</local-name>
-              <parent-name>[Extract]</parent-name>
-              <remote-alias>neighbourhood</remote-alias>
-              <ordinal>0</ordinal>
-              <family>neighbourhoods.geojson</family>
-              <local-type>string</local-type>
-              <aggregation>Count</aggregation>
-              <approx-count>36</approx-count>
-              <contains-null>true</contains-null>
-              <collation flag='0' name='binary' />
-              <object-id>[neighbourhoods.geojson_8D1AA56940A14469A919230357BB04AE]</object-id>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>neighbourhood_group</remote-name>
-              <remote-type>129</remote-type>
-              <local-name>[neighbourhood_group]</local-name>
-              <parent-name>[Extract]</parent-name>
-              <remote-alias>neighbourhood_group</remote-alias>
-              <ordinal>1</ordinal>
-              <family>neighbourhoods.geojson</family>
-              <local-type>string</local-type>
-              <aggregation>Count</aggregation>
-              <approx-count>1</approx-count>
-              <contains-null>true</contains-null>
-              <collation flag='0' name='binary' />
-              <object-id>[neighbourhoods.geojson_8D1AA56940A14469A919230357BB04AE]</object-id>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>Geometry</remote-name>
-              <remote-type>128</remote-type>
-              <local-name>[Geometry]</local-name>
-              <parent-name>[Extract]</parent-name>
-              <remote-alias>Geometry</remote-alias>
-              <ordinal>2</ordinal>
-              <family>neighbourhoods.geojson</family>
-              <local-type>spatial</local-type>
-              <aggregation>Collect</aggregation>
-              <approx-count>36</approx-count>
-              <contains-null>true</contains-null>
-              <object-id>[neighbourhoods.geojson_8D1AA56940A14469A919230357BB04AE]</object-id>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>neighborhood</remote-name>
-              <remote-type>129</remote-type>
-              <local-name>[neighborhood]</local-name>
-              <parent-name>[Extract]</parent-name>
-              <remote-alias>neighborhood</remote-alias>
-              <ordinal>3</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>string</local-type>
-              <aggregation>Count</aggregation>
-              <approx-count>36</approx-count>
-              <contains-null>true</contains-null>
-              <collation flag='0' name='LEN_RUS' />
-              <object-id>[neighbourhoods.geojson_8D1AA56940A14469A919230357BB04AE]</object-id>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>avg_price</remote-name>
-              <remote-type>5</remote-type>
-              <local-name>[avg_price]</local-name>
-              <parent-name>[Extract]</parent-name>
-              <remote-alias>avg_price</remote-alias>
-              <ordinal>4</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>real</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>36</approx-count>
-              <contains-null>true</contains-null>
-              <object-id>[neighbourhoods.geojson_8D1AA56940A14469A919230357BB04AE]</object-id>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>avg_rating</remote-name>
-              <remote-type>5</remote-type>
-              <local-name>[avg_rating]</local-name>
-              <parent-name>[Extract]</parent-name>
-              <remote-alias>avg_rating</remote-alias>
-              <ordinal>5</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>real</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>19</approx-count>
-              <contains-null>true</contains-null>
-              <object-id>[neighbourhoods.geojson_8D1AA56940A14469A919230357BB04AE]</object-id>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>avg_bathrooms</remote-name>
-              <remote-type>5</remote-type>
-              <local-name>[avg_bathrooms]</local-name>
-              <parent-name>[Extract]</parent-name>
-              <remote-alias>avg_bathrooms</remote-alias>
-              <ordinal>6</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>real</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>28</approx-count>
-              <contains-null>true</contains-null>
-              <object-id>[neighbourhoods.geojson_8D1AA56940A14469A919230357BB04AE]</object-id>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>avg_bedrooms</remote-name>
-              <remote-type>5</remote-type>
-              <local-name>[avg_bedrooms]</local-name>
-              <parent-name>[Extract]</parent-name>
-              <remote-alias>avg_bedrooms</remote-alias>
-              <ordinal>7</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>real</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>29</approx-count>
-              <contains-null>true</contains-null>
-              <object-id>[neighbourhoods.geojson_8D1AA56940A14469A919230357BB04AE]</object-id>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>avg_beds</remote-name>
-              <remote-type>5</remote-type>
-              <local-name>[avg_beds]</local-name>
-              <parent-name>[Extract]</parent-name>
-              <remote-alias>avg_beds</remote-alias>
-              <ordinal>8</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>real</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>31</approx-count>
-              <contains-null>true</contains-null>
-              <object-id>[neighbourhoods.geojson_8D1AA56940A14469A919230357BB04AE]</object-id>
-            </metadata-record>
-            <metadata-record class='column'>
-              <remote-name>total_listings</remote-name>
-              <remote-type>20</remote-type>
-              <local-name>[total_listings]</local-name>
-              <parent-name>[Extract]</parent-name>
-              <remote-alias>total_listings</remote-alias>
-              <ordinal>9</ordinal>
-              <family>neighborhood_summary.csv</family>
-              <local-type>integer</local-type>
-              <aggregation>Sum</aggregation>
-              <approx-count>33</approx-count>
-              <contains-null>true</contains-null>
-              <object-id>[neighbourhoods.geojson_8D1AA56940A14469A919230357BB04AE]</object-id>
-            </metadata-record>
-          </metadata-records>
-        </connection>
-      </extract>
       <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
       <semantic-values>
         <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
@@ -870,9 +560,6 @@
                   </columns>
                 </relation>
               </relation>
-            </properties>
-            <properties context='extract'>
-              <relation name='Extract' table='[Extract].[Extract]' type='table' />
             </properties>
           </object>
         </objects>

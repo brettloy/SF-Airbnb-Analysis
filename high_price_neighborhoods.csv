@@ -1,37 +1,29 @@
-neighborhood,avg_price
-Downtown/Civic Center,895.76
-Castro/Upper Market,767.15
-South of Market,505.08
-Financial District,445.04
-Western Addition,405.71
-Pacific Heights,405.57
-Russian Hill,403.37
-Presidio,346.11
-Diamond Heights,321.3
-Twin Peaks,292.38
-Presidio Heights,292.26
-North Beach,287.98
-Marina,287.56
-Noe Valley,268.79
-Inner Sunset,267.79
-Haight Ashbury,247.48
-Inner Richmond,232.48
-Potrero Hill,230.96
-Seacliff,222.75
-Bernal Heights,212.37
-Glen Park,207.69
-Mission,192.11
-Outer Richmond,182.42
-West of Twin Peaks,181.39
-Nob Hill,177.19
-Outer Sunset,173.44
-Chinatown,173.07
-Parkside,170.41
-Outer Mission,145.0
-Ocean View,135.09
-Bayview,132.35
-Visitacion Valley,130.34
-Lakeshore,130.32
-Golden Gate Park,116.0
-Excelsior,114.43
-Crocker Amazon,95.44
+neighborhood,avg_price,median_price
+Pacific Heights,1138.86,680.75
+Russian Hill,757.38,501.92
+Castro/Upper Market,726.02,413.0
+North Beach,689.83,526.0
+Inner Sunset,622.7,388.74
+Marina,581.01,340.0
+Haight Ashbury,544.92,368.5
+Western Addition,536.61,341.25
+South of Market,533.54,305.5
+Noe Valley,531.26,375.75
+Nob Hill,490.96,340.0
+Inner Richmond,471.79,312.0
+Mission,432.58,336.0
+Chinatown,421.65,381.5
+Financial District,416.91,235.0
+Bernal Heights,410.42,326.0
+Potrero Hill,379.49,269.77
+Downtown/Civic Center,377.93,302.83
+Parkside,357.02,314.0
+Outer Richmond,331.59,254.81
+Outer Sunset,331.41,252.5
+West of Twin Peaks,318.57,272.0
+Visitacion Valley,317.27,240.0
+Lakeshore,300.24,249.0
+Outer Mission,294.85,274.0
+Bayview,279.09,217.0
+Ocean View,275.76,258.0
+Excelsior,256.54,206.0

@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Tableau crash-recovery and temp files
+*.twbr
+.~*
+*.twb Files/
+tableau-temp/
+
+# Editor / tooling
+.vscode/
+.claude/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

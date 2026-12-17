@@ -1,0 +1,37 @@
+neighborhood,avg_price,avg_rating,avg_bathrooms,avg_bedrooms,avg_beds,total_listings
+Downtown/Civic Center,1138.54,4.7,1.03,0.79,1.74,341
+South of Market,776.18,4.77,1.44,1.32,1.56,144
+Pacific Heights,609.88,4.86,1.65,1.81,2.2,64
+Russian Hill,586.36,4.89,1.53,1.7,2.34,64
+Financial District,552.13,4.67,1.27,1.06,1.96,55
+Presidio Heights,414.77,4.94,1.54,1.92,2.38,13
+North Beach,406.28,4.8,1.61,1.44,1.92,53
+Marina,403.27,4.8,1.35,1.43,2.03,79
+Diamond Heights,393.57,4.83,2.0,2.71,3.29,7
+Inner Sunset,374.38,4.88,1.57,1.92,2.52,66
+Presidio,352.4,4.83,1.5,1.4,2.2,5
+Twin Peaks,329.7,4.92,1.37,1.73,2.37,30
+Castro/Upper Market,327.93,4.91,1.37,1.55,1.93,134
+Western Addition,320.45,4.85,1.47,1.63,1.9,187
+Noe Valley,309.8,4.92,1.4,1.76,2.07,95
+Haight Ashbury,306.56,4.88,1.4,1.87,2.27,82
+Inner Richmond,284.23,4.89,1.52,1.76,2.29,84
+Potrero Hill,254.27,4.89,1.29,1.43,1.64,56
+Mission,251.05,4.89,1.27,1.64,1.97,154
+Seacliff,242.43,4.94,1.57,1.86,2.14,7
+Nob Hill,237.57,4.79,1.07,1.08,1.49,72
+Bernal Heights,230.96,4.91,1.31,1.57,2.07,122
+Chinatown,213.38,4.8,1.08,0.92,1.52,40
+Outer Richmond,197.76,4.85,1.25,1.51,1.99,89
+Parkside,197.3,4.85,1.27,1.78,2.42,73
+Glen Park,196.68,4.92,1.16,1.47,2.0,19
+Outer Sunset,193.64,4.87,1.29,1.58,2.04,195
+West of Twin Peaks,173.09,4.84,1.29,1.31,1.77,66
+Ocean View,165.98,4.82,1.28,1.68,2.1,41
+Outer Mission,163.96,4.85,1.39,1.7,2.09,77
+Bayview,156.36,4.81,1.39,1.64,2.2,66
+Lakeshore,141.0,4.83,1.21,1.32,1.55,31
+Visitacion Valley,140.75,4.87,1.15,1.47,2.08,36
+Excelsior,132.1,4.85,1.28,1.56,1.82,80
+Golden Gate Park,124.0,4.82,1.5,1.0,1.0,2
+Crocker Amazon,109.55,4.84,1.31,1.41,1.72,29
